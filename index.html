@@ -1,0 +1,342 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Roofiz Comforts | Modern PG Living</title>
+    <meta name="description"
+        content="Roofiz Comforts - A premium, modern, and comfortable PG accommodation with single, double, and 3-sharing rooms. Apply now!">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <header class="navbar">
+        <a href="#" class="logo" style="display: flex; align-items: center;">
+            <img src="premium-logo-transparent.png?v=2" alt="Roofiz Comforts Premium Logo" style="height: 60px; width: auto; object-fit: contain;">
+        </a>
+        <nav>
+            <ul class="nav-links">
+                <li><a href="#about">About</a></li>
+                <li><a href="#amenities">Amenities</a></li>
+                <li><a href="#rooms">Rooms</a></li>
+                <li><a href="#policy">Policy</a></li>
+                <li><a href="#contact" class="btn btn-primary">Contact Us</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section class="hero">
+            <div class="hero-content">
+                <h1>Elevate Your <span class="text-gradient">Living Standard</span></h1>
+                <p>Experience premium coliving with luxury amenities, utmost security, and a vibrant community. Welcome
+                    home to Roofiz Comforts.</p>
+                <div class="hero-actions">
+                    <a href="#rooms" class="btn btn-primary">View Rooms</a>
+                    <a href="#contact" class="btn btn-secondary">Contact Us</a>
+                </div>
+            </div>
+            <div class="hero-image"
+                style="position: relative; display: flex; justify-content: center; align-items: center; padding: 20px;">
+                <div style="position: relative; max-width: 450px; width: 100%;">
+                    <img src="exterior.jpeg" alt="Roofiz Comforts PG" style="width: 100%; height: auto; max-height: 650px; object-fit: contain; border-radius: 24px; position: relative; z-index: 1;" class="floating">
+                    
+                    <div class="glass-card" style="position: absolute; bottom: -20px; left: -10px; padding: 12px 20px; border-left: 4px solid var(--success); z-index: 2; border-radius: 12px; background: rgba(20, 20, 25, 0.85); backdrop-filter: blur(10px);">
+                        <h3
+                            style="font-size: 1rem; color: white; display: flex; align-items: center; gap: 8px; margin:0;">
+                            <span style="font-size: 1.2rem;">📍</span> Prime Location</h3>
+                        <p style="font-size: 0.8rem; color: var(--success); margin: 2px 0 0 0; font-weight: bold;">
+                            Verified PG</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Amenities Section -->
+        <section id="amenities" class="amenities">
+            <div class="section-header">
+                <h2>Our <span class="text-gradient">Amenities</span></h2>
+                <p>Everything you need for a comfortable stay.</p>
+            </div>
+            <div class="grid amenities-grid">
+                <div class="feature-card">
+                    <div class="icon">💻</div>
+                    <h3>High-Speed WiFi</h3>
+                    <p>Seamless 5G network coverage.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="icon">🍽️</div>
+                    <h3>Nutritious Meals</h3>
+                    <p>3-times daily hygienic food.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="icon">🧹</div>
+                    <h3>Daily Cleaning</h3>
+                    <p>Timely room cleaning and maintenance.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="icon">🔒</div>
+                    <h3>24/7 Security</h3>
+                    <p>CCTV cameras and biometric access.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="icon">🏍️</div>
+                    <h3>Secure Parking</h3>
+                    <p>Dedicated two-wheeler parking space.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="icon">🧺</div>
+                    <h3>Laundry Service</h3>
+                    <p>Washing machine and ironing facilities.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Rooms & Pricing -->
+        <section id="rooms" class="rooms">
+            <div class="section-header">
+                <h2>Room <span class="text-gradient">Details</span></h2>
+                <p>Explore our single room, double sharing, and triple sharing options.</p>
+            </div>
+            <div class="grid room-grid">
+                <div class="room-card">
+                    <div class="room-carousel" data-index="0">
+                        <div class="carousel-images">
+                            <img src="triple-room.jpeg" alt="Triple Sharing Room" class="zoomable">
+                            <img src="triple-room-2.jpeg" alt="Triple Room View 2" class="zoomable">
+                            <img src="triple-room-3.jpeg" alt="Triple Room View 3" class="zoomable">
+                        </div>
+                        <button class="carousel-nav prev" onclick="moveCarousel(this, -1)">&#10094;</button>
+                        <button class="carousel-nav next" onclick="moveCarousel(this, 1)">&#10095;</button>
+                    </div>
+                    <div class="room-info">
+                        <h3>Triple Sharing</h3>
+                        <p class="price">₹4,500<span>/mo</span></p>
+                        <ul>
+                            <li>✓ Standard Bed & Wardrobe</li>
+                            <li>✓ Shared Washroom</li>
+                            <li>✓ Perfect for students</li>
+                        </ul>
+                        <a href="#contact" class="btn btn-outline" onclick="selectRoom('Triple')">Inquire</a>
+                    </div>
+                </div>
+                <div class="room-card featured">
+                    <div class="badge">Popular</div>
+                    <div class="room-carousel" data-index="0">
+                        <div class="carousel-images">
+                            <img src="double-room.jpeg" alt="Double Sharing Room" class="zoomable">
+                            <img src="double-room-2.jpeg" alt="Double Room View 2" class="zoomable">
+                            <img src="double-room-3.jpeg" alt="Double Room View 3" class="zoomable">
+                        </div>
+                        <button class="carousel-nav prev" onclick="moveCarousel(this, -1)">&#10094;</button>
+                        <button class="carousel-nav next" onclick="moveCarousel(this, 1)">&#10095;</button>
+                    </div>
+                    <div class="room-info">
+                        <h3>Double Sharing</h3>
+                        <p class="price">₹6,000<span>/mo</span></p>
+                        <ul>
+                            <li>✓ Premium Bed & Workspace</li>
+                            <li>✓ Attached Washroom</li>
+                            <li>✓ AC & Non-AC options</li>
+                        </ul>
+                        <a href="#contact" class="btn btn-primary" onclick="selectRoom('Double')">Inquire</a>
+                    </div>
+                </div>
+                <div class="room-card">
+                    <div class="room-carousel" data-index="0">
+                        <div class="carousel-images">
+                            <img src="single-room.jpeg" alt="Private Single Room" class="zoomable">
+                            <img src="single-room-2.jpeg" alt="Single Room View 2" class="zoomable">
+                            <img src="single-room-3.jpeg" alt="Single Room View 3" class="zoomable">
+                        </div>
+                        <button class="carousel-nav prev" onclick="moveCarousel(this, -1)">&#10094;</button>
+                        <button class="carousel-nav next" onclick="moveCarousel(this, 1)">&#10095;</button>
+                    </div>
+                    <div class="room-info">
+                        <h3>Private Single Room</h3>
+                        <p class="price">₹10,000<span>/mo</span></p>
+                        <ul>
+                            <li>✓ Full Privacy</li>
+                            <li>✓ Premium Furnishing</li>
+                            <li>✓ Attached Washroom & Balcony</li>
+                        </ul>
+                        <a href="#contact" class="btn btn-outline" onclick="selectRoom('Single')">Inquire</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Photo Gallery Section -->
+
+
+        <!-- Rules & Flexibility Section -->
+        <section id="policy" class="policy">
+            <div class="section-header">
+                <h2>Our <span class="text-gradient">Policy & Flexibility</span></h2>
+                <p>We balance community guidelines with your personal freedom.</p>
+            </div>
+
+            <div class="grid" style="grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 2rem;">
+
+                <!-- Freedom (Allowed) -->
+                <div class="glass-card" style="border-left: 4px solid var(--success);">
+                    <h3
+                        style="color: var(--success); margin-bottom: 1.5rem; display: flex; align-items: center; gap: 10px;">
+                        <span style="font-size: 1.5rem;">✓</span> Allowed
+                    </h3>
+                    <ul style="list-style: none; color: var(--text-muted); line-height: 2;">
+                        <li><span style="color: var(--success); margin-right: 8px;">✓</span> Guests till 10 PM with
+                            prior notice</li>
+                        <li><span style="color: var(--success); margin-right: 8px;">✓</span> 24/7 entry</li>
+                        <li><span style="color: var(--success); margin-right: 8px;">✓</span> Cooking in common kitchen
+                        </li>
+                        <li><span style="color: var(--success); margin-right: 8px;">✓</span> Work from home — unlimited
+                            WiFi</li>
+                        <li><span style="color: var(--success); margin-right: 8px;">✓</span> Small celebrations (inform
+                            beforehand)</li>
+                    </ul>
+                </div>
+
+                <!-- Restrictions (Not Allowed) -->
+                <div class="glass-card" style="border-left: 4px solid var(--danger);">
+                    <h3
+                        style="color: var(--danger); margin-bottom: 1.5rem; display: flex; align-items: center; gap: 10px;">
+                        <span style="font-size: 1.5rem;">✗</span> Not Allowed
+                    </h3>
+                    <ul style="list-style: none; color: var(--text-muted); line-height: 2;">
+                        <li><span style="color: var(--danger); margin-right: 8px;">✗</span> Alcohol or smoking inside
+                            rooms</li>
+                        <li><span style="color: var(--danger); margin-right: 8px;">✗</span> Loud music after 11 PM</li>
+                        <li><span style="color: var(--danger); margin-right: 8px;">✗</span> Sub-letting or unauthorized
+                            guests overnight</li>
+                        <li><span style="color: var(--danger); margin-right: 8px;">✗</span> Tampering with electrical
+                            fittings</li>
+                        <li><span style="color: var(--danger); margin-right: 8px;">✗</span> Damage to property without
+                            reporting</li>
+                    </ul>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- Contact & Location -->
+        <section id="contact" class="contact-section">
+            <div class="section-header">
+                <h2>Get in <span class="text-gradient">Touch</span></h2>
+                <p>We'd love to hear from you. Find us here or drop an application.</p>
+            </div>
+
+            <div class="grid contact-wrapper"
+                style="grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 3rem; width: 100%; max-width: 1000px; margin: 0 auto; margin-bottom: 2rem;">
+
+                <!-- Contact Details -->
+                <div class="contact-info glass-card"
+                    style="display: flex; flex-direction: column; justify-content: center; padding: 2rem 2.5rem;">
+                    <h3 style="font-size: 1.8rem; margin-bottom: 2rem;">Contact <span
+                            class="text-gradient">Details</span></h3>
+
+                    <div style="margin-bottom: 1.5rem; display: flex; align-items: flex-start; gap: 15px;">
+                        <span
+                            style="font-size: 1.5rem; background: rgba(99, 102, 241, 0.1); padding: 10px; border-radius: 10px;">📍</span>
+                        <div>
+                            <h4 style="margin-bottom: 0.3rem; font-size: 1.1rem;">Our Location</h4>
+                            <p style="color: var(--text-muted); line-height: 1.5; font-size: 0.95rem;">Roofiz Comforts, #2, 1st Cross, Mujanjinappa Layout,<br>opp. Kristu Jayanti College, Kothanur, Bengaluru - 560077</p>
+                        </div>
+                    </div>
+
+                    <div style="margin-bottom: 1.5rem; display: flex; align-items: flex-start; gap: 15px;">
+                        <span
+                            style="font-size: 1.5rem; background: rgba(99, 102, 241, 0.1); padding: 10px; border-radius: 10px;">👤</span>
+                        <div>
+                            <h4 style="margin-bottom: 0.3rem; font-size: 1.1rem;">Owner / Manager</h4>
+                            <p style="color: var(--text-muted); font-size: 0.95rem;">Irfan Syed</p>
+                        </div>
+                    </div>
+
+                    <div style="margin-bottom: 1.5rem; display: flex; align-items: flex-start; gap: 15px;">
+                        <span
+                            style="font-size: 1.5rem; background: rgba(99, 102, 241, 0.1); padding: 10px; border-radius: 10px;">📞</span>
+                        <div>
+                            <h4 style="margin-bottom: 0.3rem; font-size: 1.1rem;">Phone</h4>
+                            <p style="color: var(--text-muted); font-size: 0.95rem; margin-bottom: 0.2rem;">+91 93808 56312</p>
+                            <p style="color: var(--text-muted); font-size: 0.95rem;">+91 86603 28894</p>
+                        </div>
+                    </div>
+
+                    <div style="display: flex; align-items: flex-start; gap: 15px;">
+                        <span
+                            style="font-size: 1.5rem; background: rgba(99, 102, 241, 0.1); padding: 10px; border-radius: 10px;">✉️</span>
+                        <div>
+                            <h4 style="margin-bottom: 0.3rem; font-size: 1.1rem;">Email</h4>
+                            <p style="color: var(--text-muted); font-size: 0.95rem;">roofizcomforts03@gmail.com</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Contact / Inquiry Form -->
+                <div class="glass-form-container" style="margin: 0; max-width: 100%;">
+                    <h3 style="font-size: 1.8rem; margin-bottom: 0.5rem;">Send an <span
+                            class="text-gradient">Inquiry</span></h3>
+                    <p style="color: var(--text-muted); margin-bottom: 1.5rem; font-size: 0.9rem;">Have questions or
+                        want to visit? Drop us a message.</p>
+                    <form id="contact-form" action="https://formsubmit.co/roofizcomforts03@gmail.com" method="POST">
+                        <!-- Disabling Captcha for smooth user experience after activation -->
+                        <input type="hidden" name="_captcha" value="false">
+                        <input type="hidden" name="_subject" value="New Inquiry from Roofiz Comforts Website!">
+                        <input type="hidden" name="_next" value="#">
+                        <div class="form-group" style="margin-bottom: 1rem;">
+                            <label for="name">Full Name</label>
+                            <input type="text" id="name" name="name" required placeholder="John Doe">
+                        </div>
+                        <div class="form-group" style="margin-bottom: 1rem;">
+                            <label for="phone">Phone / Email</label>
+                            <input type="text" id="phone" name="contact_info" required placeholder="Contact info">
+                        </div>
+                        <div class="form-group" style="margin-bottom: 1.5rem;">
+                            <label for="message">Message</label>
+                            <textarea id="message" name="message" required placeholder="How can we help?"
+                                style="width: 100%; padding: 0.8rem 1rem; background: rgba(0,0,0,0.2); border: 1px solid var(--glass-border); border-radius: 8px; color: white; resize: vertical; min-height: 80px;"></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary full-width">Send Message</button>
+                    </form>
+                </div>
+            </div>
+
+            <!-- Google Map Embed -->
+            <div style="width: 100%; max-width: 1000px; margin: 0 auto; text-align: center; margin-bottom: 1.5rem;">
+                <h3 style="font-size: 1.8rem; margin-bottom: 0.8rem;">Our <span class="text-gradient">Location</span></h3>
+                <a href="https://www.google.com/maps/search/?api=1&query=Roofiz+Comforts,+Kothanur,+Bengaluru" target="_blank" class="btn btn-outline" style="padding: 0.5rem 1.5rem; font-size: 0.95rem; display: inline-flex; align-items: center; gap: 8px;">📍 Get Directions</a>
+            </div>
+            <div style="width: 100%; max-width: 1000px; margin: 0 auto; border-radius: 16px; overflow: hidden; border: 1px solid var(--glass-border); box-shadow: 0 10px 40px rgba(0,0,0,0.5);">
+                <iframe src="https://maps.google.com/maps?q=Roofiz%20Comforts,%20Kothanur,%20Bengaluru&t=&z=15&ie=UTF8&iwloc=&output=embed" width="100%" height="350" style="border:0; display:block; filter: invert(90%) hue-rotate(180deg);" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+            </div>
+        </section>
+
+    </main>
+
+    <footer>
+        <div class="footer-content">
+            <div class="logo" style="display: flex; align-items: center; justify-content: center; margin-bottom: 10px;">
+                <img src="premium-logo-transparent.png?v=2" alt="Roofiz Comforts Premium Logo" style="height: 80px; width: auto; object-fit: contain;">
+            </div>
+            <p>&copy; 2026 Roofiz Comforts. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Image Modal -->
+    <div id="image-modal" class="modal">
+        <span class="modal-close">&times;</span>
+        <button class="modal-nav prev" onclick="moveModalCarousel(-1, event)">&#10094;</button>
+        <button class="modal-nav next" onclick="moveModalCarousel(1, event)">&#10095;</button>
+        <img class="modal-content" id="modal-img">
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
